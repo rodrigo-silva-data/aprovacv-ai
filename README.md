@@ -42,4 +42,4 @@ flowchart LR
 - Custo de IA por análise
 
 ## Autor
-Rodrigo Silva
+Rodrigo Silva · [LinkedIn](https://www.linkedin.com/in/rodrigosilva-ops)
