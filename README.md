@@ -1,9 +1,13 @@
 # AprovaCV AI
 
-**SaaS de análise de currículo com IA para o mercado brasileiro.**
-O candidato envia o currículo, recebe diagnóstico e sugestões de melhoria, e desbloqueia a análise completa via pagamento.
+**SaaS com IA que analisa, otimiza e formata currículos para sistemas de triagem (ATS).**
+O candidato envia o currículo, recebe o diagnóstico e baixa a versão otimizada em PDF ou DOCX.
 
-`Next.js 15` `Supabase` `Mercado Pago` `Vercel`
+![Next.js](https://img.shields.io/badge/Next.js%2015-000000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Mercado Pago](https://img.shields.io/badge/Mercado%20Pago-Pix-00B1EA?logo=mercadopago&logoColor=white)
+
+### 🎬 [Ver o vídeo de demonstração no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7460779302540824577/)
+
+> Projeto de aprendizado técnico, construído nas férias. Não é comercializado.
 
 ---
 
@@ -11,9 +15,10 @@ O candidato envia o currículo, recebe diagnóstico e sugestões de melhoria, e 
 Candidatos brasileiros enviam currículos sem saber por que são descartados (formato, palavras-chave da vaga, clareza de resultados). Ferramentas existentes são em inglês e pensadas para outro mercado.
 
 ## Solução
-- Upload do currículo e leitura do conteúdo
-- Análise com IA: estrutura, clareza, aderência à vaga, pontos de melhoria
-- Plano gratuito + análise completa paga via Mercado Pago (Pix e cartão)
+- Upload do currículo e extração do conteúdo
+- Análise com IA (engenharia de prompts): estrutura, clareza, aderência à vaga e pontos de melhoria
+- **Reformatação automática para ATS**, com geração dos arquivos em PDF e DOCX
+- Pagamento via **Pix com QR Code** (Mercado Pago)
 - Conta de usuário e histórico de análises
 
 ## Arquitetura
@@ -29,6 +34,9 @@ flowchart LR
     MP -- webhook --> FE
 ```
 
+## O que este projeto exercitou
+Full stack (frontend e backend) · arquitetura SaaS · UI/UX · manipulação de PDF e DOCX · integração de pagamento · definição de MVP · estratégia de monetização e validação de produto
+
 ## Decisões de produto
 | Decisão | Motivo |
 |---|---|
@@ -36,7 +44,7 @@ flowchart LR
 | Supabase (Auth + DB + Storage) | Um só backend gerenciado, menos infraestrutura para manter |
 | Freemium | Mostrar valor antes de cobrar |
 
-## Métricas acompanhadas
+## Métricas definidas para o MVP
 - Conversão visitante → análise gratuita → análise paga
 - Tempo médio de análise
 - Custo de IA por análise
